@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mpilo Sandile Mkhize | Portfolio</title>
+
+    <style>   /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a002b, #3a0066, #6a00a8);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    color: #d0aaff;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #d0aaff;
+}
+
+/* SECTIONS */
+section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* GLASS */
+.glass {
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+/* PROFILE IMAGE */
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-top: 20px;
+    object-fit: cover;
+    border: 3px solid #d0aaff;
+    transition: 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #a855f7, #d946ef);
+    color: white;
+    text-decoration: none;
+}
+
+/* TITLES */
+.title {
+    margin-bottom: 20px;
+    color: #e0b3ff;
+}
+
+/* PROJECTS */
+.projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project {
+    width: 250px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-10px);
+}
+
+/* CARD */
+.card {
+    max-width: 500px;
+    margin: auto;
+}
+
+/* FOOTER */
+footer {
+    padding: 10px;
+    background: rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .projects {
+        flex-direction: column;
+        align-items: center;
+    }
+} </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <nav>
+        <h2 class="logo">Mpilo Sandile Mkhize</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Home -->
+<section id="home">
+    <div class="glass">
+        <h1>Welcome to My Portfolio</h1>
+        <p>Hi, I'm Mpilo Sandile Mkhize, a passionate student soon to be a web developer.</p>
+        <img src="WhatsApp Image 2026-04-07 at 14.21.14.jpeg" alt="Mpilo Sandile Mkhize" class="profile-img">
+        <br>
+        <a href="#projects" class="btn">View Projects</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="title">About Me</h2>
+    <div class="glass card">
+        <p>I'm currently pursuing a BSc Computer Science and Mathematics at the University of Venda, South Africa.</p>
+        <p>Skills: HTML, CSS, JavaScript, C++, Python, Java</p>
+        <p>I enjoy building modern web applications and solving real-world problems.</p>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="title">Projects</h2>
+
+    <div class="projects">
+
+        <div class="glass project">
+            <h3>Bank Application</h3>
+            <p>A program that ask for user to input their persinal detail for opening an account.</p>
+            <p><b>Tools:</b>Java</p>
+        </div>
+
+        <div class="glass project">
+            <h3>Sum Calculator</h3>
+            <p>A real-time calculator that can sum numbers.</p>
+            <p><b>Tools:</b> Java</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="title">Contact</h2>
+
+    <div class="glass card">
+        <p>Email: <a href="mailto:mpilosandil3@gmail.com">mpilosandil3@gmail.com</a></p>
+        <p>
+          Github:  <a href="https://github.com/24019108" target="_blank">GitHub</a><br>
+          LinkedIn: <a href="http://linkedin.com/in/mpilo-sandile-mkhize-49692b3b8" target="_blank">LinkedIn</a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p> Mpilo Sandile Mkhize Portfolio</p>
+</footer>
+
+</body>
+</html>
+
